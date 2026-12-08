@@ -1,0 +1,17 @@
+Column,Type,What it means
+customer_id,text,Customer number
+gender,category,Female or Male
+senior_citizen,Yes/No,Aged 60 or more
+partner,Yes/No,Has a partner
+dependents,Yes/No,Has dependents
+tenure_months,integer,Months as a customer (0 = joined this month)
+contract,category,"Month-to-month, One year or Two year"
+internet_service,category,"Fiber, DSL or None"
+online_security,category,Security add-on
+tech_support,category,Tech support add-on
+streaming,category,Streaming add-on
+paperless_billing,Yes/No,Gets bills by email only
+payment_method,category,How the customer pays
+monthly_charges_inr,number,Current monthly bill in rupees
+total_charges_inr,number,Total billed so far in rupees (blank for customers who joined this month)
+churn,Yes/No,Left the company in the last month
